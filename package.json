@@ -1,0 +1,43 @@
+{
+  "name": "progress-pt-mx",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir .prerender && node scripts/prerender.mjs && node scripts/compress.mjs",
+    "lint": "oxlint src scripts tests vite.config.ts playwright.config.ts",
+    "preview": "vite preview",
+    "start": "node scripts/serve.mjs",
+    "test": "playwright test",
+    "import:photos": "node scripts/import-clinic-photos.mjs && npm run optimize:images",
+    "optimize:videos": "node scripts/optimize-videos.mjs && npm run optimize:images",
+    "optimize:images": "node scripts/optimize-images.mjs",
+    "audit:lighthouse": "node scripts/lighthouse.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^13.1.0",
+    "lucide-react": "^1.32.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.2"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@playwright/test": "^1.63.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "lighthouse": "^13.4.1",
+    "oxlint": "^1.75.0",
+    "sharp": "^0.35.4",
+    "tailwindcss": "^4.3.3",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0"
+  }
+}

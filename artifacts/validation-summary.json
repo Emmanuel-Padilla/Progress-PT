@@ -1,0 +1,33 @@
+{
+  "build": "passed",
+  "tests": {
+    "passed": 6,
+    "failed": 0,
+    "routes": 34,
+    "viewport_widths": [
+      320,
+      375,
+      390,
+      430,
+      768,
+      1024,
+      1440
+    ]
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 5
+  },
+  "lighthouse": {
+    "performance": 86,
+    "accessibility": 100,
+    "best_practices": 100,
+    "seo": 100,
+    "LCP_seconds": 3.7,
+    "CLS": 0,
+    "TBT_ms": 10,
+    "scope": "Local mobile lab; 412px; production Analytics disabled. Subsequent typography correction affects smaller viewports only."
+  },
+  "production_deployed": false,
+  "ga4_property_receipt_verified": false
+}
