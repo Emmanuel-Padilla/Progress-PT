@@ -26,10 +26,12 @@ import facility1 from '@/assets/images/gallery/facility-01.webp';
 import facility2 from '@/assets/images/gallery/facility-02.webp';
 import facility3 from '@/assets/images/gallery/facility-03.webp';
 import alberca2 from '@/assets/images/gallery/alberca-2.webp';
+import alberca3 from '@/assets/images/gallery/alberca-3.webp';
+import alberca4 from '@/assets/images/gallery/alberca-4.webp';
 import camaraHiperbarica from '@/assets/images/gallery/camara-hiperbarica.webp';
 
 export interface GalleryItemDef {
-  id: 'recepcion' | 'atencion' | 'polea' | 'camaraNueva' | 'pesas' | 'movilidad' | 'gimnasio' | 'saunaNuevo' | 'kettlebells' | 'sesionCamara' | 'terapiaTobillo' | 'terapiaEspalda' | 'equipoCamara' | 'bienvenida' | 'saunaDetalle' | 'pesasLigeras' | 'red' | 'bicicleta' | 'sesionSauna' | 'ambienteSauna' | 'alberca1' | 'camara' | 'ejercicio' | 'entrada' | 'facility1' | 'facility2' | 'facility3' | 'alberca2' | 'camaraHiperbarica';
+  id: 'recepcion' | 'atencion' | 'polea' | 'camaraNueva' | 'pesas' | 'movilidad' | 'gimnasio' | 'saunaNuevo' | 'kettlebells' | 'sesionCamara' | 'terapiaTobillo' | 'terapiaEspalda' | 'equipoCamara' | 'bienvenida' | 'saunaDetalle' | 'pesasLigeras' | 'red' | 'bicicleta' | 'sesionSauna' | 'ambienteSauna' | 'alberca1' | 'camara' | 'ejercicio' | 'entrada' | 'facility1' | 'facility2' | 'facility3' | 'alberca2' | 'camaraHiperbarica' | 'alberca3' | 'alberca4';
   src: string;
   category: 'facility' | 'treatment' | 'other';
   aspect: 'square' | 'portrait' | 'landscape';
@@ -65,6 +67,8 @@ export const galleryItems: GalleryItemDef[] = [
   { id: 'facility1', src: facility1, category: 'other', aspect: 'landscape' },
   { id: 'alberca2', src: alberca2, category: 'facility', aspect: 'square' },
   { id: 'facility3', src: facility3, category: 'other', aspect: 'landscape' },
+  { id: 'alberca3', src: alberca3, category: 'facility', aspect: 'portrait' },
+  { id: 'alberca4', src: alberca4, category: 'facility', aspect: 'portrait' },
 ];
 
 // Curated opening selection; the gallery page retains the complete collection.

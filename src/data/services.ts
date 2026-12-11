@@ -5,17 +5,28 @@ import atencion from '@/assets/images/clinic/atencion-fisioterapia.webp';
 import terapia from '@/assets/images/clinic/terapia-tobillo.webp';
 import espalda from '@/assets/images/clinic/terapia-espalda.webp';
 import gimnasio from '@/assets/images/clinic/gimnasio-clinica.webp';
-import recepcion from '@/assets/images/clinic/recepcion-clinica.webp';
+import luzRoja from '@/assets/images/clinic/terapia-luz-roja.webp';
+import angioEsclero from '@/assets/images/clinic/angiologia-escleroterapia.webp';
+import angioVarices from '@/assets/images/clinic/angiologia-varices.webp';
+import dentalAtencion from '@/assets/images/clinic/dental-atencion.webp';
+import dentalConsulta from '@/assets/images/clinic/dental-consulta.webp';
+import dentalEquipo from '@/assets/images/clinic/dental-equipo.webp';
+import dentalRetrato1 from '@/assets/images/clinic/dental-retrato-1.webp';
+import dentalRetrato2 from '@/assets/images/clinic/dental-retrato-2.webp';
 
 type LocalizedText = Record<Language, string>;
 type LocalizedList = Record<Language, string[]>;
 
 export interface ServiceDef {
-  key: 'terapiaFisica' | 'rehabilitacionDeportiva' | 'manejoDolor' | 'fisioterapiaPostoperatoria' | 'cuidadoDental';
+  key: 'terapiaFisica' | 'rehabilitacionDeportiva' | 'manejoDolor' | 'fisioterapiaPostoperatoria' | 'cuidadoDental' | 'angiologia';
   slug: string;
   image: string;
+  /** CSS object-position for the card crop of portrait photos. */
+  imagePosition?: string;
   imageAlt: LocalizedText;
   gallery: string[];
+  /** Portrait photos: show the whole gallery as a swipeable carousel instead of a single 16:9 hero. */
+  photoLayout?: boolean;
   includes: LocalizedList;
   idealFor: LocalizedList;
   outcomes: LocalizedList;
@@ -105,12 +116,12 @@ export const services: ServiceDef[] = [
   {
     key: 'manejoDolor',
     slug: 'manejo-del-dolor',
-    image: atencion,
+    image: luzRoja,
     imageAlt: {
-      es: 'Atención de fisioterapia con equipo terapéutico en el tobillo',
-      en: "Physiotherapy care with therapeutic equipment on the ankle",
+      es: 'Terapia para el dolor de espalda con electroestimulación y lámpara de luz infrarroja',
+      en: 'Back pain therapy with electrical stimulation and an infrared heat lamp',
     },
-    gallery: [atencion, espalda],
+    gallery: [luzRoja, atencion, espalda],
     includes: {
       es: [
         'Identificación de detonantes del dolor',
@@ -185,12 +196,14 @@ export const services: ServiceDef[] = [
   {
     key: 'cuidadoDental',
     slug: 'cuidado-dental',
-    image: recepcion,
+    image: dentalAtencion,
+    imagePosition: 'center 35%',
     imageAlt: {
-      es: 'Recepción de Progress PT Medical Group',
-      en: 'Reception at Progress PT Medical Group',
+      es: 'Dentista atendiendo a un paciente en el consultorio dental de Progress PT Medical Group',
+      en: 'Dentist treating a patient in the dental office at Progress PT Medical Group',
     },
-    gallery: [recepcion],
+    gallery: [dentalAtencion, dentalConsulta, dentalEquipo, dentalRetrato1, dentalRetrato2],
+    photoLayout: true,
     includes: {
       es: [
         'Revisión clínica y detección de problemas',
@@ -220,6 +233,48 @@ export const services: ServiceDef[] = [
     outcomes: {
       es: ['Salud bucal estable', 'Menos molestias', 'Seguimiento preventivo claro'],
       en: ['Stable oral movilidad', 'Less discomfort', 'Clear preventive follow-up'],
+    },
+  },
+  {
+    key: 'angiologia',
+    slug: 'angiologia',
+    image: angioEsclero,
+    imagePosition: 'center 55%',
+    imageAlt: {
+      es: 'Aplicación de escleroterapia en una pierna con várices',
+      en: 'Sclerotherapy injection on a leg with varicose veins',
+    },
+    gallery: [angioEsclero, angioVarices],
+    photoLayout: true,
+    includes: {
+      es: [
+        'Valoración vascular y revisión de síntomas',
+        'Escleroterapia para várices y arañas vasculares',
+        'Recomendaciones de cuidado y prevención',
+        'Seguimiento de la evolución',
+      ],
+      en: [
+        'Vascular assessment and symptom review',
+        'Sclerotherapy for varicose and spider veins',
+        'Care and prevention recommendations',
+        'Progress follow-up',
+      ],
+    },
+    idealFor: {
+      es: [
+        'Várices o arañas vasculares visibles',
+        'Pesadez, cansancio o hinchazón en piernas',
+        'Pacientes que buscan mejorar su circulación',
+      ],
+      en: [
+        'Visible varicose or spider veins',
+        'Heavy, tired or swollen legs',
+        'Patients looking to improve circulation',
+      ],
+    },
+    outcomes: {
+      es: ['Piernas más ligeras', 'Mejor circulación', 'Seguimiento médico claro'],
+      en: ['Lighter legs', 'Better circulation', 'Clear medical follow-up'],
     },
   },
 ];

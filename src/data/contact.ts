@@ -12,7 +12,7 @@ export const contactInfo: ContactInfo = {
   email: '',
   address: ADDRESS,
   mapUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Progress Physical Therapy, ${ADDRESS}`)}`,
-  mapEmbedUrl: 'https://www.google.com/maps?q=20.293415,-103.220817&z=16&output=embed',
+  mapEmbedUrl: `https://www.google.com/maps?q=${encodeURIComponent(`Progress Physical Therapy, ${ADDRESS}`)}&z=17&output=embed`,
   hours: [
     { day: 'Lunes – Viernes', hours: '9:00 a.m. – 6:00 p.m.' },
     { day: 'Sábados', hours: '9:00 a.m. – 2:00 p.m.' },
