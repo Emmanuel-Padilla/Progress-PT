@@ -3,7 +3,7 @@ export const es = {
     siteName: 'Progress PT Medical Group',
     homeTitle: 'Fisioterapia y Rehabilitación en Chapala',
     homeDescription:
-      'Clínica de fisioterapia en San Antonio Tlayacapan, Jalisco. Terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria, cuidado dental y cámara hiperbárica.',
+      'Clínica de fisioterapia en San Antonio Tlayacapan, Jalisco. Terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria, cuidado dental, angiología y cámara hiperbárica.',
   },
   common: {
     switchToDark: 'Cambiar a modo oscuro',
@@ -49,7 +49,7 @@ export const es = {
     eyebrow: 'Clínica de fisioterapia en Chapala',
     title: 'Recupera tu movimiento,\nrecupera tu vida',
     description:
-      'En Progress PT Medical Group combinamos terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria y cuidado dental en un solo lugar, en San Antonio Tlayacapan, Jalisco.',
+      'En Progress PT Medical Group combinamos terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria, cuidado dental y angiología en un solo lugar, en San Antonio Tlayacapan, Jalisco.',
     ctaPrimary: 'Agenda por WhatsApp',
     ctaSecondary: 'Conoce nuestros servicios',
     stats: [
@@ -76,7 +76,7 @@ export const es = {
     eyebrow: 'Nuestros servicios',
     title: 'Un plan de recuperación para cada necesidad',
     description:
-      'Cinco especialidades integradas para acompañarte en cada etapa de tu recuperación, desde la evaluación inicial hasta el regreso a tu actividad diaria.',
+      'Seis especialidades integradas para acompañarte en cada etapa de tu recuperación, desde la evaluación inicial hasta el regreso a tu actividad diaria.',
     cta: 'Ver detalle',
     items: {
       terapiaFisica: {
@@ -109,13 +109,19 @@ export const es = {
         description:
           'Restauraciones dentales (resinas, coronas y puentes), exámenes completos para identificar caries y problemas de encías, y limpieza y profilaxis profesional para prevenir enfermedades periodontales.',
       },
+      angiologia: {
+        name: 'Angiología',
+        tagline: 'Salud vascular',
+        description:
+          'Valoración y tratamiento de las venas y la circulación de las piernas, incluyendo várices y arañas vasculares, con procedimientos como la escleroterapia para aliviar molestias y mejorar su apariencia.',
+      },
     },
   },
   hyperbaric: {
     eyebrow: 'Instalación destacada',
     title: 'Cámara Hiperbárica de Oxigenoterapia',
     description:
-      'Equipo de última tecnología diseñado para ofrecer tratamientos de oxigenoterapia en un ambiente de presión controlada, con capacidad para hasta 4 personas simultáneamente, acelerando la curación y mejorando el bienestar general.',
+      'Equipo de última tecnología diseñado para ofrecer tratamientos de oxigenoterapia en un ambiente de presión controlada, con espacio para una sola persona por sesión, acelerando la curación y mejorando el bienestar general.',
     benefits: [
       'Mejora la cicatrización de heridas crónicas o quemaduras',
       'Apoya la recuperación post-quirúrgica',
@@ -131,8 +137,8 @@ export const es = {
       'Diseñamos Progress PT Medical Group para que no tengas que ir de un consultorio a otro: evaluación, tratamiento y seguimiento suceden bajo un mismo techo.',
     highlights: [
       {
-        title: 'Cinco especialidades integradas',
-        description: 'Terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria y cuidado dental.',
+        title: 'Seis especialidades integradas',
+        description: 'Terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria, cuidado dental y angiología.',
       },
       {
         title: 'Cámara hiperbárica propia',
@@ -186,6 +192,8 @@ export const es = {
       facility2: 'Instalaciones de Progress PT Medical Group',
       facility3: 'Instalaciones de Progress PT Medical Group',
       alberca2: 'Alberca de la clínica',
+      alberca3: 'Reflejos en el agua de la alberca terapéutica',
+      alberca4: 'Alberca terapéutica interior',
       sauna: 'Sauna',
       camaraHiperbarica: 'Cámara hiperbárica de oxigenoterapia',
     },
@@ -237,7 +245,7 @@ export const es = {
       {
         question: '¿Qué servicios ofrecen?',
         answer:
-          'Terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria, cuidado dental integral y tratamientos con cámara hiperbárica de oxigenoterapia.',
+          'Terapia física, rehabilitación deportiva, manejo del dolor, fisioterapia postoperatoria, cuidado dental integral, angiología y tratamientos con cámara hiperbárica de oxigenoterapia.',
       },
       {
         question: '¿Qué es la cámara hiperbárica y para qué sirve?',
@@ -342,7 +350,7 @@ export const es = {
     eyebrow: 'Nuestros servicios',
     title: 'Soluciones integrales de salud y bienestar',
     description:
-      'Cinco especialidades diferentes bajo un mismo techo, diseñadas para acompañarte en tu camino hacia la recuperación total.',
+      'Seis especialidades diferentes bajo un mismo techo, diseñadas para acompañarte en tu camino hacia la recuperación total.',
   },
   aboutPage: {
     eyebrow: 'Nuestra historia',

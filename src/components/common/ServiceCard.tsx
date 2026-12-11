@@ -25,6 +25,7 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
             src={service.image}
             alt={service.imageAlt[language]}
             loading="lazy"
+            style={service.imagePosition ? { objectPosition: service.imagePosition } : undefined}
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.12]"
           />
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(17,24,23,0.08),rgba(17,24,23,0.72))] group-hover:bg-[linear-gradient(180deg,rgba(17,24,23,0.18),rgba(17,24,23,0.82))] transition-colors duration-300" />

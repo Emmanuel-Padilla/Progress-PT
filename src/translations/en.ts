@@ -5,7 +5,7 @@ export const en: Translations = {
     siteName: 'Progress PT Medical Group',
     homeTitle: 'Physical Therapy & Rehab in Chapala',
     homeDescription:
-      'Physical therapy clinic in San Antonio Tlayacapan, Jalisco. Physical therapy, sports rehab, pain management, post-surgical physiotherapy, dental care and hyperbaric chamber.',
+      'Physical therapy clinic in San Antonio Tlayacapan, Jalisco. Physical therapy, sports rehab, pain management, post-surgical physiotherapy, dental care, angiology and hyperbaric chamber.',
   },
   common: {
     switchToDark: 'Switch to dark mode',
@@ -51,7 +51,7 @@ export const en: Translations = {
     eyebrow: 'Physical therapy clinic in Chapala',
     title: 'Move again,\nlive again',
     description:
-      'At Progress PT Medical Group we bring together physical therapy, sports rehab, pain management, post-surgical physiotherapy and dental care in one place, in San Antonio Tlayacapan, Jalisco.',
+      'At Progress PT Medical Group we bring together physical therapy, sports rehab, pain management, post-surgical physiotherapy, dental care and angiology in one place, in San Antonio Tlayacapan, Jalisco.',
     ctaPrimary: 'Book via WhatsApp',
     ctaSecondary: 'See our services',
     stats: [
@@ -78,7 +78,7 @@ export const en: Translations = {
     eyebrow: 'Our services',
     title: 'A recovery plan for every need',
     description:
-      'Five integrated specialties to support every stage of your recovery, from the initial evaluation to returning to your daily activity.',
+      'Six integrated specialties to support every stage of your recovery, from the initial evaluation to returning to your daily activity.',
     cta: 'See details',
     items: {
       terapiaFisica: {
@@ -111,13 +111,19 @@ export const en: Translations = {
         description:
           'Dental restorations (fillings, crowns and bridges), full exams to identify cavities and gum problems, and professional cleaning to prevent periodontal disease.',
       },
+      angiologia: {
+        name: 'Angiology',
+        tagline: 'Vascular health',
+        description:
+          'Assessment and treatment of leg veins and circulation, including varicose and spider veins, with procedures such as sclerotherapy to relieve discomfort and improve their appearance.',
+      },
     },
   },
   hyperbaric: {
     eyebrow: 'Featured facility',
     title: 'Hyperbaric Oxygen Therapy Chamber',
     description:
-      'State-of-the-art equipment designed to deliver oxygen therapy in a pressure-controlled environment, with capacity for up to 4 people at once, accelerating healing and improving overall wellbeing.',
+      'State-of-the-art equipment designed to deliver oxygen therapy in a pressure-controlled environment, with room for one person per session, accelerating healing and improving overall wellbeing.',
     benefits: [
       'Improves healing of chronic wounds or burns',
       'Supports post-surgical recovery',
@@ -133,8 +139,8 @@ export const en: Translations = {
       'We built Progress PT Medical Group so you don’t have to move between offices: evaluation, treatment and follow-up all happen under one roof.',
     highlights: [
       {
-        title: 'Five integrated specialties',
-        description: 'Physical therapy, sports rehab, pain management, post-surgical physiotherapy and dental care.',
+        title: 'Six integrated specialties',
+        description: 'Physical therapy, sports rehab, pain management, post-surgical physiotherapy, dental care and angiology.',
       },
       {
         title: 'Our own hyperbaric chamber',
@@ -188,6 +194,8 @@ export const en: Translations = {
       facility2: 'Progress PT Medical Group facilities',
       facility3: 'Progress PT Medical Group facilities',
       alberca2: 'Clinic pool',
+      alberca3: 'Reflections on the therapeutic pool water',
+      alberca4: 'Indoor therapeutic pool',
       sauna: 'Sauna',
       camaraHiperbarica: 'Hyperbaric oxygen therapy chamber',
     },
@@ -239,7 +247,7 @@ export const en: Translations = {
       {
         question: 'What services do you offer?',
         answer:
-          'Physical therapy, sports rehabilitation, pain management, post-surgical physiotherapy, comprehensive dental care and hyperbaric oxygen therapy treatments.',
+          'Physical therapy, sports rehabilitation, pain management, post-surgical physiotherapy, comprehensive dental care, angiology and hyperbaric oxygen therapy treatments.',
       },
       {
         question: 'What is the hyperbaric chamber and what is it used for?',
@@ -343,7 +351,7 @@ export const en: Translations = {
     eyebrow: 'Our services',
     title: 'Comprehensive health and wellness solutions',
     description:
-      'Five different specialties under one roof, designed to accompany you on your path to full recovery.',
+      'Six different specialties under one roof, designed to accompany you on your path to full recovery.',
   },
   aboutPage: {
     eyebrow: 'Our story',

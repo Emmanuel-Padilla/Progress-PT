@@ -3,199 +3,246 @@ import image0 from '@/assets/images/clinic/ambiente-sauna.webp';
 import image0_320 from '@/assets/images/responsive/ambiente-sauna-320.webp';
 import image0_640 from '@/assets/images/responsive/ambiente-sauna-640.webp';
 import image0_960 from '@/assets/images/responsive/ambiente-sauna-960.webp';
-import image1 from '@/assets/images/clinic/atencion-fisioterapia.webp';
-import image1_320 from '@/assets/images/responsive/atencion-fisioterapia-320.webp';
-import image1_640 from '@/assets/images/responsive/atencion-fisioterapia-640.webp';
-import image1_960 from '@/assets/images/responsive/atencion-fisioterapia-960.webp';
-import image2 from '@/assets/images/clinic/bicicleta-rehabilitacion.webp';
-import image2_320 from '@/assets/images/responsive/bicicleta-rehabilitacion-320.webp';
-import image2_640 from '@/assets/images/responsive/bicicleta-rehabilitacion-640.webp';
-import image2_960 from '@/assets/images/responsive/bicicleta-rehabilitacion-960.webp';
-import image3 from '@/assets/images/clinic/bienvenida-clinica.webp';
-import image3_320 from '@/assets/images/responsive/bienvenida-clinica-320.webp';
-import image3_640 from '@/assets/images/responsive/bienvenida-clinica-640.webp';
-import image3_960 from '@/assets/images/responsive/bienvenida-clinica-960.webp';
-import image4 from '@/assets/images/clinic/camara-abierta.webp';
-import image4_320 from '@/assets/images/responsive/camara-abierta-320.webp';
-import image4_640 from '@/assets/images/responsive/camara-abierta-640.webp';
-import image4_960 from '@/assets/images/responsive/camara-abierta-960.webp';
-import image5 from '@/assets/images/clinic/ejercicio-polea.webp';
-import image5_320 from '@/assets/images/responsive/ejercicio-polea-320.webp';
-import image5_640 from '@/assets/images/responsive/ejercicio-polea-640.webp';
-import image5_960 from '@/assets/images/responsive/ejercicio-polea-960.webp';
-import image6 from '@/assets/images/clinic/equipo-hiperbarico.webp';
-import image6_320 from '@/assets/images/responsive/equipo-hiperbarico-320.webp';
-import image6_640 from '@/assets/images/responsive/equipo-hiperbarico-640.webp';
-import image6_960 from '@/assets/images/responsive/equipo-hiperbarico-960.webp';
-import image7 from '@/assets/images/clinic/gimnasio-clinica.webp';
-import image7_320 from '@/assets/images/responsive/gimnasio-clinica-320.webp';
-import image7_640 from '@/assets/images/responsive/gimnasio-clinica-640.webp';
-import image7_960 from '@/assets/images/responsive/gimnasio-clinica-960.webp';
-import image8 from '@/assets/images/clinic/mancuernas.webp';
-import image8_320 from '@/assets/images/responsive/mancuernas-320.webp';
-import image8_640 from '@/assets/images/responsive/mancuernas-640.webp';
-import image8_960 from '@/assets/images/responsive/mancuernas-960.webp';
-import image9 from '@/assets/images/clinic/movilidad-tobillo.webp';
-import image9_320 from '@/assets/images/responsive/movilidad-tobillo-320.webp';
-import image9_640 from '@/assets/images/responsive/movilidad-tobillo-640.webp';
-import image9_960 from '@/assets/images/responsive/movilidad-tobillo-960.webp';
-import image10 from '@/assets/images/clinic/pesas-funcionales.webp';
-import image10_320 from '@/assets/images/responsive/pesas-funcionales-320.webp';
-import image10_640 from '@/assets/images/responsive/pesas-funcionales-640.webp';
-import image10_960 from '@/assets/images/responsive/pesas-funcionales-960.webp';
-import image11 from '@/assets/images/clinic/pesas-rehabilitacion.webp';
-import image11_320 from '@/assets/images/responsive/pesas-rehabilitacion-320.webp';
-import image11_640 from '@/assets/images/responsive/pesas-rehabilitacion-640.webp';
-import image11_960 from '@/assets/images/responsive/pesas-rehabilitacion-960.webp';
-import image12 from '@/assets/images/clinic/recepcion-clinica.webp';
-import image12_320 from '@/assets/images/responsive/recepcion-clinica-320.webp';
-import image12_640 from '@/assets/images/responsive/recepcion-clinica-640.webp';
-import image12_960 from '@/assets/images/responsive/recepcion-clinica-960.webp';
-import image13 from '@/assets/images/clinic/red-entrenamiento.webp';
-import image13_320 from '@/assets/images/responsive/red-entrenamiento-320.webp';
-import image13_640 from '@/assets/images/responsive/red-entrenamiento-640.webp';
-import image13_960 from '@/assets/images/responsive/red-entrenamiento-960.webp';
-import image14 from '@/assets/images/clinic/sauna-banca.webp';
-import image14_320 from '@/assets/images/responsive/sauna-banca-320.webp';
-import image14_640 from '@/assets/images/responsive/sauna-banca-640.webp';
-import image14_960 from '@/assets/images/responsive/sauna-banca-960.webp';
-import image15 from '@/assets/images/clinic/sauna-interior.webp';
-import image15_320 from '@/assets/images/responsive/sauna-interior-320.webp';
-import image15_640 from '@/assets/images/responsive/sauna-interior-640.webp';
-import image15_960 from '@/assets/images/responsive/sauna-interior-960.webp';
-import image16 from '@/assets/images/clinic/sesion-hiperbarica.webp';
-import image16_320 from '@/assets/images/responsive/sesion-hiperbarica-320.webp';
-import image16_640 from '@/assets/images/responsive/sesion-hiperbarica-640.webp';
-import image16_960 from '@/assets/images/responsive/sesion-hiperbarica-960.webp';
-import image17 from '@/assets/images/clinic/sesion-sauna.webp';
-import image17_320 from '@/assets/images/responsive/sesion-sauna-320.webp';
-import image17_640 from '@/assets/images/responsive/sesion-sauna-640.webp';
-import image17_960 from '@/assets/images/responsive/sesion-sauna-960.webp';
-import image18 from '@/assets/images/clinic/terapia-espalda.webp';
-import image18_320 from '@/assets/images/responsive/terapia-espalda-320.webp';
-import image18_640 from '@/assets/images/responsive/terapia-espalda-640.webp';
-import image18_960 from '@/assets/images/responsive/terapia-espalda-960.webp';
-import image19 from '@/assets/images/clinic/terapia-tobillo.webp';
-import image19_320 from '@/assets/images/responsive/terapia-tobillo-320.webp';
-import image19_640 from '@/assets/images/responsive/terapia-tobillo-640.webp';
-import image19_960 from '@/assets/images/responsive/terapia-tobillo-960.webp';
-import image20 from '@/assets/images/gallery/alberca-1.webp';
-import image20_320 from '@/assets/images/responsive/alberca-1-320.webp';
-import image20_640 from '@/assets/images/responsive/alberca-1-640.webp';
-import image20_960 from '@/assets/images/responsive/alberca-1-960.webp';
-import image21 from '@/assets/images/gallery/alberca-2.webp';
-import image21_320 from '@/assets/images/responsive/alberca-2-320.webp';
-import image21_640 from '@/assets/images/responsive/alberca-2-640.webp';
-import image21_960 from '@/assets/images/responsive/alberca-2-960.webp';
-import image22 from '@/assets/images/gallery/camara-hiperbarica.webp';
-import image22_320 from '@/assets/images/responsive/camara-hiperbarica-320.webp';
-import image22_640 from '@/assets/images/responsive/camara-hiperbarica-640.webp';
-import image22_960 from '@/assets/images/responsive/camara-hiperbarica-960.webp';
-import image23 from '@/assets/images/gallery/camara.webp';
-import image23_320 from '@/assets/images/responsive/camara-320.webp';
-import image23_640 from '@/assets/images/responsive/camara-640.webp';
-import image23_960 from '@/assets/images/responsive/camara-960.webp';
-import image24 from '@/assets/images/gallery/chamber-poster.webp';
-import image24_320 from '@/assets/images/responsive/chamber-poster-320.webp';
-import image24_640 from '@/assets/images/responsive/chamber-poster-640.webp';
-import image24_960 from '@/assets/images/responsive/chamber-poster-960.webp';
-import image25 from '@/assets/images/gallery/ejercicio.webp';
-import image25_320 from '@/assets/images/responsive/ejercicio-320.webp';
-import image25_640 from '@/assets/images/responsive/ejercicio-640.webp';
-import image25_960 from '@/assets/images/responsive/ejercicio-960.webp';
-import image26 from '@/assets/images/gallery/entrada.webp';
-import image26_320 from '@/assets/images/responsive/entrada-320.webp';
-import image27 from '@/assets/images/gallery/facility-01.webp';
-import image27_320 from '@/assets/images/responsive/facility-01-320.webp';
-import image27_640 from '@/assets/images/responsive/facility-01-640.webp';
-import image27_960 from '@/assets/images/responsive/facility-01-960.webp';
-import image28 from '@/assets/images/gallery/facility-02.webp';
-import image28_320 from '@/assets/images/responsive/facility-02-320.webp';
-import image28_640 from '@/assets/images/responsive/facility-02-640.webp';
-import image28_960 from '@/assets/images/responsive/facility-02-960.webp';
-import image29 from '@/assets/images/gallery/facility-03.webp';
-import image29_320 from '@/assets/images/responsive/facility-03-320.webp';
-import image29_640 from '@/assets/images/responsive/facility-03-640.webp';
-import image29_960 from '@/assets/images/responsive/facility-03-960.webp';
-import image30 from '@/assets/images/gallery/gym-poster.webp';
-import image30_320 from '@/assets/images/responsive/gym-poster-320.webp';
-import image30_640 from '@/assets/images/responsive/gym-poster-640.webp';
-import image30_960 from '@/assets/images/responsive/gym-poster-960.webp';
-import image31 from '@/assets/images/gallery/pool-poster.webp';
-import image31_320 from '@/assets/images/responsive/pool-poster-320.webp';
-import image31_640 from '@/assets/images/responsive/pool-poster-640.webp';
-import image31_960 from '@/assets/images/responsive/pool-poster-960.webp';
-import image32 from '@/assets/images/gallery/sauna.webp';
-import image32_320 from '@/assets/images/responsive/sauna-320.webp';
-import image32_640 from '@/assets/images/responsive/sauna-640.webp';
-import image32_960 from '@/assets/images/responsive/sauna-960.webp';
-import image33 from '@/assets/images/blog/clinica.webp';
-import image33_320 from '@/assets/images/responsive/clinica-320.webp';
-import image33_640 from '@/assets/images/responsive/clinica-640.webp';
-import image33_960 from '@/assets/images/responsive/clinica-960.webp';
-import image34 from '@/assets/images/hero/inicio.webp';
-import image34_320 from '@/assets/images/responsive/inicio-320.webp';
-import image34_640 from '@/assets/images/responsive/inicio-640.webp';
-import image34_960 from '@/assets/images/responsive/inicio-960.webp';
-import image35 from '@/assets/images/video-posters/alberca-video.webp';
-import image35_320 from '@/assets/images/responsive/alberca-video-320.webp';
-import image35_640 from '@/assets/images/responsive/alberca-video-640.webp';
-import image35_960 from '@/assets/images/responsive/alberca-video-960.webp';
-import image36 from '@/assets/images/video-posters/camara-hiperbarica-video.webp';
-import image36_320 from '@/assets/images/responsive/camara-hiperbarica-video-320.webp';
-import image36_640 from '@/assets/images/responsive/camara-hiperbarica-video-640.webp';
-import image36_960 from '@/assets/images/responsive/camara-hiperbarica-video-960.webp';
-import image37 from '@/assets/images/video-posters/fortalecimiento-video.webp';
-import image37_320 from '@/assets/images/responsive/fortalecimiento-video-320.webp';
-import image37_640 from '@/assets/images/responsive/fortalecimiento-video-640.webp';
-import image38 from '@/assets/images/video-posters/gimnasio-video.webp';
-import image38_320 from '@/assets/images/responsive/gimnasio-video-320.webp';
-import image38_640 from '@/assets/images/responsive/gimnasio-video-640.webp';
-import image38_960 from '@/assets/images/responsive/gimnasio-video-960.webp';
-import image39 from '@/assets/images/video-posters/rehabilitacion-video.webp';
-import image39_320 from '@/assets/images/responsive/rehabilitacion-video-320.webp';
-import image39_640 from '@/assets/images/responsive/rehabilitacion-video-640.webp';
-import image39_960 from '@/assets/images/responsive/rehabilitacion-video-960.webp';
+import image1 from '@/assets/images/clinic/angiologia-escleroterapia.webp';
+import image1_320 from '@/assets/images/responsive/angiologia-escleroterapia-320.webp';
+import image1_640 from '@/assets/images/responsive/angiologia-escleroterapia-640.webp';
+import image1_960 from '@/assets/images/responsive/angiologia-escleroterapia-960.webp';
+import image2 from '@/assets/images/clinic/angiologia-varices.webp';
+import image2_320 from '@/assets/images/responsive/angiologia-varices-320.webp';
+import image2_640 from '@/assets/images/responsive/angiologia-varices-640.webp';
+import image3 from '@/assets/images/clinic/atencion-fisioterapia.webp';
+import image3_320 from '@/assets/images/responsive/atencion-fisioterapia-320.webp';
+import image3_640 from '@/assets/images/responsive/atencion-fisioterapia-640.webp';
+import image3_960 from '@/assets/images/responsive/atencion-fisioterapia-960.webp';
+import image4 from '@/assets/images/clinic/bicicleta-rehabilitacion.webp';
+import image4_320 from '@/assets/images/responsive/bicicleta-rehabilitacion-320.webp';
+import image4_640 from '@/assets/images/responsive/bicicleta-rehabilitacion-640.webp';
+import image4_960 from '@/assets/images/responsive/bicicleta-rehabilitacion-960.webp';
+import image5 from '@/assets/images/clinic/bienvenida-clinica.webp';
+import image5_320 from '@/assets/images/responsive/bienvenida-clinica-320.webp';
+import image5_640 from '@/assets/images/responsive/bienvenida-clinica-640.webp';
+import image5_960 from '@/assets/images/responsive/bienvenida-clinica-960.webp';
+import image6 from '@/assets/images/clinic/camara-abierta.webp';
+import image6_320 from '@/assets/images/responsive/camara-abierta-320.webp';
+import image6_640 from '@/assets/images/responsive/camara-abierta-640.webp';
+import image6_960 from '@/assets/images/responsive/camara-abierta-960.webp';
+import image7 from '@/assets/images/clinic/dental-atencion.webp';
+import image7_320 from '@/assets/images/responsive/dental-atencion-320.webp';
+import image7_640 from '@/assets/images/responsive/dental-atencion-640.webp';
+import image7_960 from '@/assets/images/responsive/dental-atencion-960.webp';
+import image8 from '@/assets/images/clinic/dental-consulta.webp';
+import image8_320 from '@/assets/images/responsive/dental-consulta-320.webp';
+import image8_640 from '@/assets/images/responsive/dental-consulta-640.webp';
+import image9 from '@/assets/images/clinic/dental-equipo.webp';
+import image9_320 from '@/assets/images/responsive/dental-equipo-320.webp';
+import image9_640 from '@/assets/images/responsive/dental-equipo-640.webp';
+import image10 from '@/assets/images/clinic/dental-retrato-1.webp';
+import image10_320 from '@/assets/images/responsive/dental-retrato-1-320.webp';
+import image10_640 from '@/assets/images/responsive/dental-retrato-1-640.webp';
+import image10_960 from '@/assets/images/responsive/dental-retrato-1-960.webp';
+import image11 from '@/assets/images/clinic/dental-retrato-2.webp';
+import image11_320 from '@/assets/images/responsive/dental-retrato-2-320.webp';
+import image11_640 from '@/assets/images/responsive/dental-retrato-2-640.webp';
+import image11_960 from '@/assets/images/responsive/dental-retrato-2-960.webp';
+import image12 from '@/assets/images/clinic/ejercicio-polea.webp';
+import image12_320 from '@/assets/images/responsive/ejercicio-polea-320.webp';
+import image12_640 from '@/assets/images/responsive/ejercicio-polea-640.webp';
+import image12_960 from '@/assets/images/responsive/ejercicio-polea-960.webp';
+import image13 from '@/assets/images/clinic/equipo-hiperbarico.webp';
+import image13_320 from '@/assets/images/responsive/equipo-hiperbarico-320.webp';
+import image13_640 from '@/assets/images/responsive/equipo-hiperbarico-640.webp';
+import image13_960 from '@/assets/images/responsive/equipo-hiperbarico-960.webp';
+import image14 from '@/assets/images/clinic/gimnasio-clinica.webp';
+import image14_320 from '@/assets/images/responsive/gimnasio-clinica-320.webp';
+import image14_640 from '@/assets/images/responsive/gimnasio-clinica-640.webp';
+import image14_960 from '@/assets/images/responsive/gimnasio-clinica-960.webp';
+import image15 from '@/assets/images/clinic/mancuernas.webp';
+import image15_320 from '@/assets/images/responsive/mancuernas-320.webp';
+import image15_640 from '@/assets/images/responsive/mancuernas-640.webp';
+import image15_960 from '@/assets/images/responsive/mancuernas-960.webp';
+import image16 from '@/assets/images/clinic/movilidad-tobillo.webp';
+import image16_320 from '@/assets/images/responsive/movilidad-tobillo-320.webp';
+import image16_640 from '@/assets/images/responsive/movilidad-tobillo-640.webp';
+import image16_960 from '@/assets/images/responsive/movilidad-tobillo-960.webp';
+import image17 from '@/assets/images/clinic/pesas-funcionales.webp';
+import image17_320 from '@/assets/images/responsive/pesas-funcionales-320.webp';
+import image17_640 from '@/assets/images/responsive/pesas-funcionales-640.webp';
+import image17_960 from '@/assets/images/responsive/pesas-funcionales-960.webp';
+import image18 from '@/assets/images/clinic/pesas-rehabilitacion.webp';
+import image18_320 from '@/assets/images/responsive/pesas-rehabilitacion-320.webp';
+import image18_640 from '@/assets/images/responsive/pesas-rehabilitacion-640.webp';
+import image18_960 from '@/assets/images/responsive/pesas-rehabilitacion-960.webp';
+import image19 from '@/assets/images/clinic/recepcion-clinica.webp';
+import image19_320 from '@/assets/images/responsive/recepcion-clinica-320.webp';
+import image19_640 from '@/assets/images/responsive/recepcion-clinica-640.webp';
+import image19_960 from '@/assets/images/responsive/recepcion-clinica-960.webp';
+import image20 from '@/assets/images/clinic/red-entrenamiento.webp';
+import image20_320 from '@/assets/images/responsive/red-entrenamiento-320.webp';
+import image20_640 from '@/assets/images/responsive/red-entrenamiento-640.webp';
+import image20_960 from '@/assets/images/responsive/red-entrenamiento-960.webp';
+import image21 from '@/assets/images/clinic/sauna-banca.webp';
+import image21_320 from '@/assets/images/responsive/sauna-banca-320.webp';
+import image21_640 from '@/assets/images/responsive/sauna-banca-640.webp';
+import image21_960 from '@/assets/images/responsive/sauna-banca-960.webp';
+import image22 from '@/assets/images/clinic/sauna-interior.webp';
+import image22_320 from '@/assets/images/responsive/sauna-interior-320.webp';
+import image22_640 from '@/assets/images/responsive/sauna-interior-640.webp';
+import image22_960 from '@/assets/images/responsive/sauna-interior-960.webp';
+import image23 from '@/assets/images/clinic/sesion-hiperbarica.webp';
+import image23_320 from '@/assets/images/responsive/sesion-hiperbarica-320.webp';
+import image23_640 from '@/assets/images/responsive/sesion-hiperbarica-640.webp';
+import image23_960 from '@/assets/images/responsive/sesion-hiperbarica-960.webp';
+import image24 from '@/assets/images/clinic/sesion-sauna.webp';
+import image24_320 from '@/assets/images/responsive/sesion-sauna-320.webp';
+import image24_640 from '@/assets/images/responsive/sesion-sauna-640.webp';
+import image24_960 from '@/assets/images/responsive/sesion-sauna-960.webp';
+import image25 from '@/assets/images/clinic/terapia-espalda.webp';
+import image25_320 from '@/assets/images/responsive/terapia-espalda-320.webp';
+import image25_640 from '@/assets/images/responsive/terapia-espalda-640.webp';
+import image25_960 from '@/assets/images/responsive/terapia-espalda-960.webp';
+import image26 from '@/assets/images/clinic/terapia-luz-roja.webp';
+import image26_320 from '@/assets/images/responsive/terapia-luz-roja-320.webp';
+import image26_640 from '@/assets/images/responsive/terapia-luz-roja-640.webp';
+import image26_960 from '@/assets/images/responsive/terapia-luz-roja-960.webp';
+import image27 from '@/assets/images/clinic/terapia-tobillo.webp';
+import image27_320 from '@/assets/images/responsive/terapia-tobillo-320.webp';
+import image27_640 from '@/assets/images/responsive/terapia-tobillo-640.webp';
+import image27_960 from '@/assets/images/responsive/terapia-tobillo-960.webp';
+import image28 from '@/assets/images/gallery/alberca-1.webp';
+import image28_320 from '@/assets/images/responsive/alberca-1-320.webp';
+import image28_640 from '@/assets/images/responsive/alberca-1-640.webp';
+import image28_960 from '@/assets/images/responsive/alberca-1-960.webp';
+import image29 from '@/assets/images/gallery/alberca-2.webp';
+import image29_320 from '@/assets/images/responsive/alberca-2-320.webp';
+import image29_640 from '@/assets/images/responsive/alberca-2-640.webp';
+import image29_960 from '@/assets/images/responsive/alberca-2-960.webp';
+import image30 from '@/assets/images/gallery/alberca-3.webp';
+import image30_320 from '@/assets/images/responsive/alberca-3-320.webp';
+import image30_640 from '@/assets/images/responsive/alberca-3-640.webp';
+import image30_960 from '@/assets/images/responsive/alberca-3-960.webp';
+import image31 from '@/assets/images/gallery/alberca-4.webp';
+import image31_320 from '@/assets/images/responsive/alberca-4-320.webp';
+import image31_640 from '@/assets/images/responsive/alberca-4-640.webp';
+import image31_960 from '@/assets/images/responsive/alberca-4-960.webp';
+import image32 from '@/assets/images/gallery/camara-hiperbarica.webp';
+import image32_320 from '@/assets/images/responsive/camara-hiperbarica-320.webp';
+import image32_640 from '@/assets/images/responsive/camara-hiperbarica-640.webp';
+import image32_960 from '@/assets/images/responsive/camara-hiperbarica-960.webp';
+import image33 from '@/assets/images/gallery/camara.webp';
+import image33_320 from '@/assets/images/responsive/camara-320.webp';
+import image33_640 from '@/assets/images/responsive/camara-640.webp';
+import image33_960 from '@/assets/images/responsive/camara-960.webp';
+import image34 from '@/assets/images/gallery/chamber-poster.webp';
+import image34_320 from '@/assets/images/responsive/chamber-poster-320.webp';
+import image34_640 from '@/assets/images/responsive/chamber-poster-640.webp';
+import image34_960 from '@/assets/images/responsive/chamber-poster-960.webp';
+import image35 from '@/assets/images/gallery/ejercicio.webp';
+import image35_320 from '@/assets/images/responsive/ejercicio-320.webp';
+import image35_640 from '@/assets/images/responsive/ejercicio-640.webp';
+import image35_960 from '@/assets/images/responsive/ejercicio-960.webp';
+import image36 from '@/assets/images/gallery/entrada.webp';
+import image36_320 from '@/assets/images/responsive/entrada-320.webp';
+import image37 from '@/assets/images/gallery/facility-01.webp';
+import image37_320 from '@/assets/images/responsive/facility-01-320.webp';
+import image37_640 from '@/assets/images/responsive/facility-01-640.webp';
+import image37_960 from '@/assets/images/responsive/facility-01-960.webp';
+import image38 from '@/assets/images/gallery/facility-02.webp';
+import image38_320 from '@/assets/images/responsive/facility-02-320.webp';
+import image38_640 from '@/assets/images/responsive/facility-02-640.webp';
+import image38_960 from '@/assets/images/responsive/facility-02-960.webp';
+import image39 from '@/assets/images/gallery/facility-03.webp';
+import image39_320 from '@/assets/images/responsive/facility-03-320.webp';
+import image39_640 from '@/assets/images/responsive/facility-03-640.webp';
+import image39_960 from '@/assets/images/responsive/facility-03-960.webp';
+import image40 from '@/assets/images/gallery/gym-poster.webp';
+import image40_320 from '@/assets/images/responsive/gym-poster-320.webp';
+import image40_640 from '@/assets/images/responsive/gym-poster-640.webp';
+import image40_960 from '@/assets/images/responsive/gym-poster-960.webp';
+import image41 from '@/assets/images/gallery/pool-poster.webp';
+import image41_320 from '@/assets/images/responsive/pool-poster-320.webp';
+import image41_640 from '@/assets/images/responsive/pool-poster-640.webp';
+import image41_960 from '@/assets/images/responsive/pool-poster-960.webp';
+import image42 from '@/assets/images/gallery/sauna.webp';
+import image42_320 from '@/assets/images/responsive/sauna-320.webp';
+import image42_640 from '@/assets/images/responsive/sauna-640.webp';
+import image42_960 from '@/assets/images/responsive/sauna-960.webp';
+import image43 from '@/assets/images/blog/clinica.webp';
+import image43_320 from '@/assets/images/responsive/clinica-320.webp';
+import image43_640 from '@/assets/images/responsive/clinica-640.webp';
+import image43_960 from '@/assets/images/responsive/clinica-960.webp';
+import image44 from '@/assets/images/hero/inicio.webp';
+import image44_320 from '@/assets/images/responsive/inicio-320.webp';
+import image44_640 from '@/assets/images/responsive/inicio-640.webp';
+import image44_960 from '@/assets/images/responsive/inicio-960.webp';
+import image45 from '@/assets/images/video-posters/alberca-video.webp';
+import image45_320 from '@/assets/images/responsive/alberca-video-320.webp';
+import image45_640 from '@/assets/images/responsive/alberca-video-640.webp';
+import image45_960 from '@/assets/images/responsive/alberca-video-960.webp';
+import image46 from '@/assets/images/video-posters/camara-hiperbarica-video.webp';
+import image46_320 from '@/assets/images/responsive/camara-hiperbarica-video-320.webp';
+import image46_640 from '@/assets/images/responsive/camara-hiperbarica-video-640.webp';
+import image46_960 from '@/assets/images/responsive/camara-hiperbarica-video-960.webp';
+import image47 from '@/assets/images/video-posters/fortalecimiento-video.webp';
+import image47_320 from '@/assets/images/responsive/fortalecimiento-video-320.webp';
+import image47_640 from '@/assets/images/responsive/fortalecimiento-video-640.webp';
+import image48 from '@/assets/images/video-posters/gimnasio-video.webp';
+import image48_320 from '@/assets/images/responsive/gimnasio-video-320.webp';
+import image48_640 from '@/assets/images/responsive/gimnasio-video-640.webp';
+import image48_960 from '@/assets/images/responsive/gimnasio-video-960.webp';
+import image49 from '@/assets/images/video-posters/rehabilitacion-video.webp';
+import image49_320 from '@/assets/images/responsive/rehabilitacion-video-320.webp';
+import image49_640 from '@/assets/images/responsive/rehabilitacion-video-640.webp';
+import image49_960 from '@/assets/images/responsive/rehabilitacion-video-960.webp';
 export const imageInfo: Record<string, { width: number; height: number; srcSet?: string }> = {
 [image0]: { width: 1200, height: 1800, srcSet: [image0_320 + ' 320w', image0_640 + ' 640w', image0_960 + ' 960w', image0 + ' 1200w'].join(', ') },
-[image1]: { width: 1800, height: 1200, srcSet: [image1_320 + ' 320w', image1_640 + ' 640w', image1_960 + ' 960w', image1 + ' 1800w'].join(', ') },
-[image2]: { width: 1200, height: 1800, srcSet: [image2_320 + ' 320w', image2_640 + ' 640w', image2_960 + ' 960w', image2 + ' 1200w'].join(', ') },
+[image1]: { width: 1068, height: 1600, srcSet: [image1_320 + ' 320w', image1_640 + ' 640w', image1_960 + ' 960w', image1 + ' 1068w'].join(', ') },
+[image2]: { width: 657, height: 1232, srcSet: [image2_320 + ' 320w', image2_640 + ' 640w', image2 + ' 657w'].join(', ') },
 [image3]: { width: 1800, height: 1200, srcSet: [image3_320 + ' 320w', image3_640 + ' 640w', image3_960 + ' 960w', image3 + ' 1800w'].join(', ') },
-[image4]: { width: 1800, height: 1200, srcSet: [image4_320 + ' 320w', image4_640 + ' 640w', image4_960 + ' 960w', image4 + ' 1800w'].join(', ') },
-[image5]: { width: 1200, height: 1800, srcSet: [image5_320 + ' 320w', image5_640 + ' 640w', image5_960 + ' 960w', image5 + ' 1200w'].join(', ') },
+[image4]: { width: 1200, height: 1800, srcSet: [image4_320 + ' 320w', image4_640 + ' 640w', image4_960 + ' 960w', image4 + ' 1200w'].join(', ') },
+[image5]: { width: 1800, height: 1200, srcSet: [image5_320 + ' 320w', image5_640 + ' 640w', image5_960 + ' 960w', image5 + ' 1800w'].join(', ') },
 [image6]: { width: 1800, height: 1200, srcSet: [image6_320 + ' 320w', image6_640 + ' 640w', image6_960 + ' 960w', image6 + ' 1800w'].join(', ') },
-[image7]: { width: 1200, height: 1800, srcSet: [image7_320 + ' 320w', image7_640 + ' 640w', image7_960 + ' 960w', image7 + ' 1200w'].join(', ') },
-[image8]: { width: 1200, height: 1800, srcSet: [image8_320 + ' 320w', image8_640 + ' 640w', image8_960 + ' 960w', image8 + ' 1200w'].join(', ') },
-[image9]: { width: 1800, height: 1200, srcSet: [image9_320 + ' 320w', image9_640 + ' 640w', image9_960 + ' 960w', image9 + ' 1800w'].join(', ') },
-[image10]: { width: 1200, height: 1800, srcSet: [image10_320 + ' 320w', image10_640 + ' 640w', image10_960 + ' 960w', image10 + ' 1200w'].join(', ') },
-[image11]: { width: 1200, height: 1800, srcSet: [image11_320 + ' 320w', image11_640 + ' 640w', image11_960 + ' 960w', image11 + ' 1200w'].join(', ') },
-[image12]: { width: 1800, height: 1200, srcSet: [image12_320 + ' 320w', image12_640 + ' 640w', image12_960 + ' 960w', image12 + ' 1800w'].join(', ') },
-[image13]: { width: 1200, height: 1800, srcSet: [image13_320 + ' 320w', image13_640 + ' 640w', image13_960 + ' 960w', image13 + ' 1200w'].join(', ') },
-[image14]: { width: 1800, height: 1200, srcSet: [image14_320 + ' 320w', image14_640 + ' 640w', image14_960 + ' 960w', image14 + ' 1800w'].join(', ') },
-[image15]: { width: 1800, height: 1200, srcSet: [image15_320 + ' 320w', image15_640 + ' 640w', image15_960 + ' 960w', image15 + ' 1800w'].join(', ') },
+[image7]: { width: 1229, height: 1536, srcSet: [image7_320 + ' 320w', image7_640 + ' 640w', image7_960 + ' 960w', image7 + ' 1229w'].join(', ') },
+[image8]: { width: 708, height: 1536, srcSet: [image8_320 + ' 320w', image8_640 + ' 640w', image8 + ' 708w'].join(', ') },
+[image9]: { width: 843, height: 1168, srcSet: [image9_320 + ' 320w', image9_640 + ' 640w', image9 + ' 843w'].join(', ') },
+[image10]: { width: 1229, height: 1536, srcSet: [image10_320 + ' 320w', image10_640 + ' 640w', image10_960 + ' 960w', image10 + ' 1229w'].join(', ') },
+[image11]: { width: 1024, height: 1536, srcSet: [image11_320 + ' 320w', image11_640 + ' 640w', image11_960 + ' 960w', image11 + ' 1024w'].join(', ') },
+[image12]: { width: 1200, height: 1800, srcSet: [image12_320 + ' 320w', image12_640 + ' 640w', image12_960 + ' 960w', image12 + ' 1200w'].join(', ') },
+[image13]: { width: 1800, height: 1200, srcSet: [image13_320 + ' 320w', image13_640 + ' 640w', image13_960 + ' 960w', image13 + ' 1800w'].join(', ') },
+[image14]: { width: 1200, height: 1800, srcSet: [image14_320 + ' 320w', image14_640 + ' 640w', image14_960 + ' 960w', image14 + ' 1200w'].join(', ') },
+[image15]: { width: 1200, height: 1800, srcSet: [image15_320 + ' 320w', image15_640 + ' 640w', image15_960 + ' 960w', image15 + ' 1200w'].join(', ') },
 [image16]: { width: 1800, height: 1200, srcSet: [image16_320 + ' 320w', image16_640 + ' 640w', image16_960 + ' 960w', image16 + ' 1800w'].join(', ') },
 [image17]: { width: 1200, height: 1800, srcSet: [image17_320 + ' 320w', image17_640 + ' 640w', image17_960 + ' 960w', image17 + ' 1200w'].join(', ') },
-[image18]: { width: 1800, height: 1200, srcSet: [image18_320 + ' 320w', image18_640 + ' 640w', image18_960 + ' 960w', image18 + ' 1800w'].join(', ') },
+[image18]: { width: 1200, height: 1800, srcSet: [image18_320 + ' 320w', image18_640 + ' 640w', image18_960 + ' 960w', image18 + ' 1200w'].join(', ') },
 [image19]: { width: 1800, height: 1200, srcSet: [image19_320 + ' 320w', image19_640 + ' 640w', image19_960 + ' 960w', image19 + ' 1800w'].join(', ') },
-[image20]: { width: 1280, height: 960, srcSet: [image20_320 + ' 320w', image20_640 + ' 640w', image20_960 + ' 960w', image20 + ' 1280w'].join(', ') },
-[image21]: { width: 1600, height: 1600, srcSet: [image21_320 + ' 320w', image21_640 + ' 640w', image21_960 + ' 960w', image21 + ' 1600w'].join(', ') },
-[image22]: { width: 1600, height: 1200, srcSet: [image22_320 + ' 320w', image22_640 + ' 640w', image22_960 + ' 960w', image22 + ' 1600w'].join(', ') },
-[image23]: { width: 1600, height: 1200, srcSet: [image23_320 + ' 320w', image23_640 + ' 640w', image23_960 + ' 960w', image23 + ' 1600w'].join(', ') },
-[image24]: { width: 1280, height: 720, srcSet: [image24_320 + ' 320w', image24_640 + ' 640w', image24_960 + ' 960w', image24 + ' 1280w'].join(', ') },
-[image25]: { width: 1280, height: 960, srcSet: [image25_320 + ' 320w', image25_640 + ' 640w', image25_960 + ' 960w', image25 + ' 1280w'].join(', ') },
-[image26]: { width: 480, height: 360, srcSet: [image26_320 + ' 320w', image26 + ' 480w'].join(', ') },
-[image27]: { width: 1600, height: 1200, srcSet: [image27_320 + ' 320w', image27_640 + ' 640w', image27_960 + ' 960w', image27 + ' 1600w'].join(', ') },
-[image28]: { width: 1600, height: 2133, srcSet: [image28_320 + ' 320w', image28_640 + ' 640w', image28_960 + ' 960w', image28 + ' 1600w'].join(', ') },
-[image29]: { width: 1600, height: 1200, srcSet: [image29_320 + ' 320w', image29_640 + ' 640w', image29_960 + ' 960w', image29 + ' 1600w'].join(', ') },
-[image30]: { width: 1280, height: 720, srcSet: [image30_320 + ' 320w', image30_640 + ' 640w', image30_960 + ' 960w', image30 + ' 1280w'].join(', ') },
-[image31]: { width: 1280, height: 720, srcSet: [image31_320 + ' 320w', image31_640 + ' 640w', image31_960 + ' 960w', image31 + ' 1280w'].join(', ') },
-[image32]: { width: 1200, height: 1600, srcSet: [image32_320 + ' 320w', image32_640 + ' 640w', image32_960 + ' 960w', image32 + ' 1200w'].join(', ') },
-[image33]: { width: 1600, height: 891, srcSet: [image33_320 + ' 320w', image33_640 + ' 640w', image33_960 + ' 960w', image33 + ' 1600w'].join(', ') },
-[image34]: { width: 1600, height: 1200, srcSet: [image34_320 + ' 320w', image34_640 + ' 640w', image34_960 + ' 960w', image34 + ' 1600w'].join(', ') },
-[image35]: { width: 1280, height: 720, srcSet: [image35_320 + ' 320w', image35_640 + ' 640w', image35_960 + ' 960w', image35 + ' 1280w'].join(', ') },
-[image36]: { width: 1280, height: 720, srcSet: [image36_320 + ' 320w', image36_640 + ' 640w', image36_960 + ' 960w', image36 + ' 1280w'].join(', ') },
-[image37]: { width: 720, height: 1280, srcSet: [image37_320 + ' 320w', image37_640 + ' 640w', image37 + ' 720w'].join(', ') },
-[image38]: { width: 1280, height: 720, srcSet: [image38_320 + ' 320w', image38_640 + ' 640w', image38_960 + ' 960w', image38 + ' 1280w'].join(', ') },
-[image39]: { width: 1280, height: 720, srcSet: [image39_320 + ' 320w', image39_640 + ' 640w', image39_960 + ' 960w', image39 + ' 1280w'].join(', ') },
+[image20]: { width: 1200, height: 1800, srcSet: [image20_320 + ' 320w', image20_640 + ' 640w', image20_960 + ' 960w', image20 + ' 1200w'].join(', ') },
+[image21]: { width: 1800, height: 1200, srcSet: [image21_320 + ' 320w', image21_640 + ' 640w', image21_960 + ' 960w', image21 + ' 1800w'].join(', ') },
+[image22]: { width: 1800, height: 1200, srcSet: [image22_320 + ' 320w', image22_640 + ' 640w', image22_960 + ' 960w', image22 + ' 1800w'].join(', ') },
+[image23]: { width: 1800, height: 1200, srcSet: [image23_320 + ' 320w', image23_640 + ' 640w', image23_960 + ' 960w', image23 + ' 1800w'].join(', ') },
+[image24]: { width: 1200, height: 1800, srcSet: [image24_320 + ' 320w', image24_640 + ' 640w', image24_960 + ' 960w', image24 + ' 1200w'].join(', ') },
+[image25]: { width: 1800, height: 1200, srcSet: [image25_320 + ' 320w', image25_640 + ' 640w', image25_960 + ' 960w', image25 + ' 1800w'].join(', ') },
+[image26]: { width: 1600, height: 1067, srcSet: [image26_320 + ' 320w', image26_640 + ' 640w', image26_960 + ' 960w', image26 + ' 1600w'].join(', ') },
+[image27]: { width: 1800, height: 1200, srcSet: [image27_320 + ' 320w', image27_640 + ' 640w', image27_960 + ' 960w', image27 + ' 1800w'].join(', ') },
+[image28]: { width: 1280, height: 960, srcSet: [image28_320 + ' 320w', image28_640 + ' 640w', image28_960 + ' 960w', image28 + ' 1280w'].join(', ') },
+[image29]: { width: 1600, height: 1600, srcSet: [image29_320 + ' 320w', image29_640 + ' 640w', image29_960 + ' 960w', image29 + ' 1600w'].join(', ') },
+[image30]: { width: 1600, height: 2400, srcSet: [image30_320 + ' 320w', image30_640 + ' 640w', image30_960 + ' 960w', image30 + ' 1600w'].join(', ') },
+[image31]: { width: 1600, height: 2400, srcSet: [image31_320 + ' 320w', image31_640 + ' 640w', image31_960 + ' 960w', image31 + ' 1600w'].join(', ') },
+[image32]: { width: 1600, height: 1200, srcSet: [image32_320 + ' 320w', image32_640 + ' 640w', image32_960 + ' 960w', image32 + ' 1600w'].join(', ') },
+[image33]: { width: 1600, height: 1200, srcSet: [image33_320 + ' 320w', image33_640 + ' 640w', image33_960 + ' 960w', image33 + ' 1600w'].join(', ') },
+[image34]: { width: 1280, height: 720, srcSet: [image34_320 + ' 320w', image34_640 + ' 640w', image34_960 + ' 960w', image34 + ' 1280w'].join(', ') },
+[image35]: { width: 1280, height: 960, srcSet: [image35_320 + ' 320w', image35_640 + ' 640w', image35_960 + ' 960w', image35 + ' 1280w'].join(', ') },
+[image36]: { width: 480, height: 360, srcSet: [image36_320 + ' 320w', image36 + ' 480w'].join(', ') },
+[image37]: { width: 1600, height: 1200, srcSet: [image37_320 + ' 320w', image37_640 + ' 640w', image37_960 + ' 960w', image37 + ' 1600w'].join(', ') },
+[image38]: { width: 1600, height: 2133, srcSet: [image38_320 + ' 320w', image38_640 + ' 640w', image38_960 + ' 960w', image38 + ' 1600w'].join(', ') },
+[image39]: { width: 1600, height: 1200, srcSet: [image39_320 + ' 320w', image39_640 + ' 640w', image39_960 + ' 960w', image39 + ' 1600w'].join(', ') },
+[image40]: { width: 1280, height: 720, srcSet: [image40_320 + ' 320w', image40_640 + ' 640w', image40_960 + ' 960w', image40 + ' 1280w'].join(', ') },
+[image41]: { width: 1280, height: 720, srcSet: [image41_320 + ' 320w', image41_640 + ' 640w', image41_960 + ' 960w', image41 + ' 1280w'].join(', ') },
+[image42]: { width: 1200, height: 1600, srcSet: [image42_320 + ' 320w', image42_640 + ' 640w', image42_960 + ' 960w', image42 + ' 1200w'].join(', ') },
+[image43]: { width: 1600, height: 891, srcSet: [image43_320 + ' 320w', image43_640 + ' 640w', image43_960 + ' 960w', image43 + ' 1600w'].join(', ') },
+[image44]: { width: 1600, height: 1200, srcSet: [image44_320 + ' 320w', image44_640 + ' 640w', image44_960 + ' 960w', image44 + ' 1600w'].join(', ') },
+[image45]: { width: 1280, height: 720, srcSet: [image45_320 + ' 320w', image45_640 + ' 640w', image45_960 + ' 960w', image45 + ' 1280w'].join(', ') },
+[image46]: { width: 1280, height: 720, srcSet: [image46_320 + ' 320w', image46_640 + ' 640w', image46_960 + ' 960w', image46 + ' 1280w'].join(', ') },
+[image47]: { width: 720, height: 1280, srcSet: [image47_320 + ' 320w', image47_640 + ' 640w', image47 + ' 720w'].join(', ') },
+[image48]: { width: 1280, height: 720, srcSet: [image48_320 + ' 320w', image48_640 + ' 640w', image48_960 + ' 960w', image48 + ' 1280w'].join(', ') },
+[image49]: { width: 1280, height: 720, srcSet: [image49_320 + ' 320w', image49_640 + ' 640w', image49_960 + ' 960w', image49 + ' 1280w'].join(', ') },
 '/images/logo-progress-pt.webp': { width: 96, height: 96 }
 };

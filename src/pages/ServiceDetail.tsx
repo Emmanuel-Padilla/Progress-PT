@@ -1,6 +1,7 @@
 import { VideoFeature } from '@/components/common/VideoFeature';
 import { clinicVideos } from '@/data/videos';
 import { OptimizedImage } from '@/components/common/OptimizedImage';
+import { PhotoCarousel } from '@/components/common/PhotoCarousel';
 import { NotFound } from './NotFound';
 import { ArrowLeft, CheckCircle2, MessageCircle } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
@@ -72,9 +73,15 @@ export function ServiceDetail() {
             </Reveal>
           </div>
 
-          <Reveal delay={0.12} className="mt-10 overflow-hidden rounded-[2rem] border border-border-subtle bg-surface shadow-[0_30px_80px_rgba(17,35,32,0.08)]">
-            <OptimizedImage loading="eager" sizes="(max-width: 1280px) 100vw, 1200px" src={service.image} alt={service.imageAlt[language]} className="aspect-[16/9] w-full object-cover" />
-          </Reveal>
+          {service.photoLayout ? (
+            <Reveal delay={0.12} className="mt-10">
+              <PhotoCarousel images={service.gallery} alt={service.imageAlt[language]} />
+            </Reveal>
+          ) : (
+            <Reveal delay={0.12} className="mt-10 overflow-hidden rounded-[2rem] border border-border-subtle bg-surface shadow-[0_30px_80px_rgba(17,35,32,0.08)]">
+              <OptimizedImage loading="eager" sizes="(max-width: 1280px) 100vw, 1200px" src={service.image} alt={service.imageAlt[language]} className="aspect-[16/9] w-full object-cover" />
+            </Reveal>
+          )}
 
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             <Reveal>
