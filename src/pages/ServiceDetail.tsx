@@ -117,6 +117,64 @@ export function ServiceDetail() {
             </Reveal>
           </div>
 
+          {service.details && (() => {
+            const d = service.details[language];
+            return (
+              <div className="mt-10 space-y-6">
+                <Reveal>
+                  <div className="rounded-[1.8rem] border border-border-subtle bg-surface/90 p-7 shadow-[0_16px_40px_rgba(15,39,35,0.05)]">
+                    <h2 className="font-heading text-2xl font-extrabold tracking-[-0.04em] text-text-primary">{d.process.title}</h2>
+                    <p className="mt-3 max-w-3xl text-sm leading-7 text-text-secondary">{d.process.intro}</p>
+                    <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                      {d.process.items.map((item) => (
+                        <div key={item} className="flex items-start gap-3 text-sm text-text-secondary">
+                          <CheckCircle2 className="mt-0.5 h-4.5 w-4.5 shrink-0 text-brand-500" />
+                          <span>{item}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </Reveal>
+
+                <div className="grid gap-6 lg:grid-cols-2">
+                  <Reveal>
+                    <div className="h-full rounded-[1.8rem] border border-border-subtle bg-white/80 p-7 shadow-[0_16px_40px_rgba(15,39,35,0.05)] dark:bg-white/5">
+                      <h2 className="font-heading text-2xl font-extrabold tracking-[-0.04em] text-text-primary">{d.commitment.title}</h2>
+                      <p className="mt-3 text-sm leading-7 text-text-secondary">{d.commitment.text}</p>
+                      <h3 className="mt-6 font-heading text-lg font-bold text-text-primary">{d.commitment.distinguishTitle}</h3>
+                      <div className="mt-4 space-y-3">
+                        {d.commitment.distinguishItems.map((item) => (
+                          <div key={item} className="flex items-start gap-3 text-sm text-text-secondary">
+                            <CheckCircle2 className="mt-0.5 h-4.5 w-4.5 shrink-0 text-brand-500" />
+                            <span>{item}</span>
+                          </div>
+                        ))}
+                      </div>
+                      <p className="mt-6 text-sm font-semibold leading-7 text-text-primary">{d.commitment.closing}</p>
+                    </div>
+                  </Reveal>
+
+                  <Reveal delay={0.08}>
+                    <div className="flex h-full flex-col gap-6">
+                      <div className="rounded-[1.8rem] border border-border-subtle bg-surface/90 p-7 shadow-[0_16px_40px_rgba(15,39,35,0.05)]">
+                        <h2 className="font-heading text-2xl font-extrabold tracking-[-0.04em] text-text-primary">{d.space.title}</h2>
+                        <p className="mt-3 text-sm leading-7 text-text-secondary">{d.space.text}</p>
+                      </div>
+                      <div className="flex-1 rounded-[1.8rem] border border-border-subtle bg-white/80 p-7 shadow-[0_16px_40px_rgba(15,39,35,0.05)] dark:bg-white/5">
+                        <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-700 dark:text-brand-300">{d.brand.tagline}</p>
+                        <h2 className="mt-2 font-heading text-2xl font-extrabold tracking-[-0.04em] text-text-primary">{d.brand.name}</h2>
+                        {d.brand.paragraphs.map((para) => (
+                          <p key={para} className="mt-3 text-sm leading-7 text-text-secondary">{para}</p>
+                        ))}
+                        <p className="mt-4 text-sm font-semibold text-brand-700 dark:text-brand-300">{d.brand.cta}</p>
+                      </div>
+                    </div>
+                  </Reveal>
+                </div>
+              </div>
+            );
+          })()}
+
           {service.key === 'rehabilitacionDeportiva' && (
             <Reveal className="my-16 border-y border-border-subtle py-12 lg:my-20 lg:py-16">
               <VideoFeature video={clinicVideos.strength} />

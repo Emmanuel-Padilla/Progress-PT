@@ -17,6 +17,13 @@ import dentalRetrato2 from '@/assets/images/clinic/dental-retrato-2.webp';
 type LocalizedText = Record<Language, string>;
 type LocalizedList = Record<Language, string[]>;
 
+export interface ServiceDetails {
+  process: { title: string; intro: string; items: string[] };
+  space: { title: string; text: string };
+  commitment: { title: string; text: string; distinguishTitle: string; distinguishItems: string[]; closing: string };
+  brand: { name: string; tagline: string; cta: string; paragraphs: string[] };
+}
+
 export interface ServiceDef {
   key: 'terapiaFisica' | 'rehabilitacionDeportiva' | 'manejoDolor' | 'fisioterapiaPostoperatoria' | 'cuidadoDental' | 'angiologia';
   slug: string;
@@ -27,6 +34,8 @@ export interface ServiceDef {
   gallery: string[];
   /** Portrait photos: show the whole gallery as a swipeable carousel instead of a single 16:9 hero. */
   photoLayout?: boolean;
+  /** Optional long-form sections rendered below the main cards. */
+  details?: Record<Language, ServiceDetails>;
   includes: LocalizedList;
   idealFor: LocalizedList;
   outcomes: LocalizedList;
@@ -204,18 +213,110 @@ export const services: ServiceDef[] = [
     },
     gallery: [dentalAtencion, dentalConsulta, dentalEquipo, dentalRetrato1, dentalRetrato2],
     photoLayout: true,
+    details: {
+      es: {
+        process: {
+          title: 'Valoración integral y atención personalizada',
+          intro: 'Cada tratamiento comienza con una valoración detallada de tu salud bucal. Analizamos tus necesidades, expectativas y objetivos para diseñar un plan de tratamiento adecuado para ti.',
+          items: [
+            'Evaluación integral de tu salud bucal.',
+            'Diagnóstico y planificación digital.',
+            'Explicación detallada de las opciones de tratamiento.',
+            'Diseño personalizado de tu sonrisa.',
+            'Acompañamiento durante cada etapa del tratamiento.',
+            'Enfoque en estética, funcionalidad y bienestar.',
+          ],
+        },
+        space: {
+          title: 'Un espacio a la altura de tu sonrisa',
+          text: 'Instalaciones modernas, equipamiento especializado y un ambiente diseñado para brindarte comodidad, tranquilidad y confianza durante cada visita. Descubre una experiencia diferente en el cuidado de tu salud bucal.',
+        },
+        commitment: {
+          title: 'Nuestro compromiso contigo',
+          text: 'Brindamos una atención odontológica integral, enfocada en preservar la salud bucal, recuperar la funcionalidad y realzar la belleza natural de cada sonrisa.',
+          distinguishTitle: '¿Qué nos distingue?',
+          distinguishItems: [
+            'Atención profesional y personalizada.',
+            'Diagnóstico y planificación de tratamientos.',
+            'Materiales dentales de alta calidad.',
+            'Enfoque en la conservación de los dientes naturales.',
+            'Protocolos de higiene y bioseguridad.',
+            'Tratamientos orientados a la estética y funcionalidad.',
+            'Instalaciones cómodas y modernas.',
+          ],
+          closing: 'Más que una sonrisa hermosa, buscamos una sonrisa saludable, funcional y duradera.',
+        },
+        brand: {
+          name: 'Dental Point',
+          tagline: 'Odontología integral y estética',
+          cta: 'Agenda tu valoración personalizada',
+          paragraphs: [
+            'Dental Point nace de una pasión compartida por la odontología y del compromiso de brindar una atención profesional, ética y humana.',
+            'Como hermanos y profesionales, compartimos una misma visión: cuidar la salud bucal de nuestros pacientes, combinando conocimiento, precisión y sensibilidad estética para ofrecer una atención integral y personalizada.',
+          ],
+        },
+      },
+      en: {
+        process: {
+          title: 'Comprehensive assessment and personalized care',
+          intro: 'Every treatment starts with a detailed assessment of your oral health. We look at your needs, expectations and goals to design a treatment plan that is right for you.',
+          items: [
+            'Comprehensive evaluation of your oral health.',
+            'Digital diagnosis and planning.',
+            'Detailed explanation of treatment options.',
+            'Personalized smile design.',
+            'Support through every stage of treatment.',
+            'Focus on aesthetics, function and wellbeing.',
+          ],
+        },
+        space: {
+          title: 'A space worthy of your smile',
+          text: 'Modern facilities, specialized equipment and an environment designed to give you comfort, calm and confidence at every visit. Discover a different experience in caring for your oral health.',
+        },
+        commitment: {
+          title: 'Our commitment to you',
+          text: 'We provide comprehensive dental care focused on preserving oral health, restoring function and enhancing the natural beauty of every smile.',
+          distinguishTitle: 'What sets us apart',
+          distinguishItems: [
+            'Professional, personalized care.',
+            'Diagnosis and treatment planning.',
+            'High-quality dental materials.',
+            'Focus on preserving natural teeth.',
+            'Hygiene and biosafety protocols.',
+            'Treatments geared to aesthetics and function.',
+            'Comfortable, modern facilities.',
+          ],
+          closing: 'More than a beautiful smile, we aim for a healthy, functional and lasting one.',
+        },
+        brand: {
+          name: 'Dental Point',
+          tagline: 'Comprehensive and aesthetic dentistry',
+          cta: 'Book your personalized assessment',
+          paragraphs: [
+            'Dental Point was born from a shared passion for dentistry and a commitment to professional, ethical and humane care.',
+            'As brothers and professionals, we share one vision: caring for our patients’ oral health, combining knowledge, precision and aesthetic sensitivity to deliver comprehensive, personalized care.',
+          ],
+        },
+      },
+    },
     includes: {
       es: [
-        'Revisión clínica y detección de problemas',
-        'Limpieza y profilaxis profesional',
-        'Resinas, coronas y puentes',
-        'Orientación preventiva personalizada',
+        'Odontología preventiva y restauradora',
+        'Rehabilitación oral',
+        'Coronas y puentes fijos',
+        'Carillas dentales',
+        'Blanqueamiento dental',
+        'Diseño de sonrisa',
+        'Limpiezas dentales',
       ],
       en: [
-        'Clinical exam and issue detection',
-        'Professional cleaning and prophylaxis',
-        'Fillings, crowns, and bridges',
-        'Personalized preventive guidance',
+        'Preventive and restorative dentistry',
+        'Oral rehabilitation',
+        'Crowns and fixed bridges',
+        'Dental veneers',
+        'Teeth whitening',
+        'Smile design',
+        'Dental cleanings',
       ],
     },
     idealFor: {
@@ -232,7 +333,7 @@ export const services: ServiceDef[] = [
     },
     outcomes: {
       es: ['Salud bucal estable', 'Menos molestias', 'Seguimiento preventivo claro'],
-      en: ['Stable oral movilidad', 'Less discomfort', 'Clear preventive follow-up'],
+      en: ['Stable oral health', 'Less discomfort', 'Clear preventive follow-up'],
     },
   },
   {
@@ -248,16 +349,18 @@ export const services: ServiceDef[] = [
     photoLayout: true,
     includes: {
       es: [
-        'Valoración vascular y revisión de síntomas',
-        'Escleroterapia para várices y arañas vasculares',
-        'Recomendaciones de cuidado y prevención',
-        'Seguimiento de la evolución',
+        'Consulta de valoración vascular',
+        'Escleroterapia para várices pequeñas y telangiectasias',
+        'Curación y manejo de heridas',
+        'Valoración de úlceras venosas y pie diabético',
+        'Evaluación y seguimiento de enfermedades venosas y arteriales',
       ],
       en: [
-        'Vascular assessment and symptom review',
-        'Sclerotherapy for varicose and spider veins',
-        'Care and prevention recommendations',
-        'Progress follow-up',
+        'Vascular assessment consultation',
+        'Sclerotherapy for small varicose veins and telangiectasias',
+        'Wound care and management',
+        'Assessment of venous ulcers and diabetic foot',
+        'Evaluation and follow-up of venous and arterial disease',
       ],
     },
     idealFor: {
