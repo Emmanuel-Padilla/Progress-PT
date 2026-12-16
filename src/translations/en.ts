@@ -109,13 +109,13 @@ export const en: Translations = {
         name: 'Comprehensive Dental Care',
         tagline: 'Complete oral health',
         description:
-          'Dental restorations (fillings, crowns and bridges), full exams to identify cavities and gum problems, and professional cleaning to prevent periodontal disease.',
+          'Comprehensive dental care focused on preserving oral health, restoring function and enhancing the natural beauty of every smile, with diagnosis, treatment planning and high-quality materials.',
       },
       angiologia: {
         name: 'Angiology',
         tagline: 'Vascular health',
         description:
-          'Assessment and treatment of leg veins and circulation, including varicose and spider veins, with procedures such as sclerotherapy to relieve discomfort and improve their appearance.',
+          'Vascular health is essential to your wellbeing. We offer medical assessment and treatment options for venous disease, with a personalized approach tailored to each patient’s needs.',
       },
     },
   },

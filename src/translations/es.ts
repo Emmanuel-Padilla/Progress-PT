@@ -107,13 +107,13 @@ export const es = {
         name: 'Cuidado Dental Integral',
         tagline: 'Salud bucal completa',
         description:
-          'Restauraciones dentales (resinas, coronas y puentes), exámenes completos para identificar caries y problemas de encías, y limpieza y profilaxis profesional para prevenir enfermedades periodontales.',
+          'Atención odontológica integral enfocada en preservar la salud bucal, recuperar la funcionalidad y realzar la belleza natural de cada sonrisa, con diagnóstico, planificación y materiales de alta calidad.',
       },
       angiologia: {
         name: 'Angiología',
         tagline: 'Salud vascular',
         description:
-          'Valoración y tratamiento de las venas y la circulación de las piernas, incluyendo várices y arañas vasculares, con procedimientos como la escleroterapia para aliviar molestias y mejorar su apariencia.',
+          'La salud vascular es fundamental para tu bienestar. Ofrecemos valoración médica y alternativas de tratamiento para enfermedades venosas, con un enfoque personalizado de acuerdo con las necesidades de cada paciente.',
       },
     },
   },
